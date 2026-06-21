@@ -1,0 +1,11 @@
+# Binaries
+*.exe
+*.out
+
+# Go build cache
+pz11-graphql/vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
